@@ -49,6 +49,7 @@ export VISUAL=nvim
 # ALIASES
 
 alias ap='ansible-playbook'
+alias dx='distrobox'
 alias ai='ansible-inventory'
 alias ls='ls --color=auto'
 alias goon='gh dash'
@@ -102,6 +103,9 @@ alias cps="~/scripts/rotate-creds-copilot.sh"
 alias oc="opencode ."
 alias pro="pnpm run dev"
 alias wm='workmux'   
+alias tru='turbo dev'   
+alias goo='go run .'   
+
 
 # Use this when you different configs
 # Neovim test profile
@@ -212,3 +216,10 @@ if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)
 
 # Added by Antigravity CLI installer
 export PATH="/home/lelouch/.local/bin:$PATH"
+
+# bun completions
+[ -s "/home/lelouch/.bun/_bun" ] && source "/home/lelouch/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
